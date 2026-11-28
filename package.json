@@ -1,6 +1,6 @@
 {
   "name": "react-schemaorg",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "displayName": "React: Schema.org",
   "description": "Typed Schema.org JSON-LD in React",
   "authors": [
@@ -17,11 +17,11 @@
     "@babel/preset-typescript": "^7.28.5",
     "@types/jest": "^30.0.0",
     "@types/react": "^19.2.14",
-    "@types/react-test-renderer": "^19.1.0",
+    "@types/react-dom": "^19.3.0",
     "jest": "^30.2.0",
     "prettier": "^3.8.1",
     "react": "^19.2.4",
-    "react-test-renderer": "^19.2.4",
+    "react-dom": "^19.3.1",
     "schema-dts": "^2.0.0",
     "typescript": "^5.9.3"
   },
